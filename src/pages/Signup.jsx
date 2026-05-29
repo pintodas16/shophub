@@ -4,7 +4,8 @@ import GoogleIcon from "../assets/img/authentication/google.png";
 import { Link } from "react-router-dom";
 
 import InputText from '../Components/InputText';
-import InputError from '../Components/ui/InputError';
+
+import InputError from '../Components/UI/InputError';
 import InputPassword from '../Components/InputPassword';
 import Title from '../Components/Title';
 import Logo from '../Components/UI/Logo';
