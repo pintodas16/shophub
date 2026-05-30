@@ -16,17 +16,46 @@
 
 **Overview**
 
-ShopHub is a lightweight React landing application scaffolded with Vite. It includes HMR, Tailwind/PostCSS, and a focused ESLint setup so you can iterate quickly while following sensible defaults for production builds.
+ShopHub is a frontend e-commerce project designed to showcase modern UI/UX practices using React. The project includes shopping, authentication, and informational pages commonly found in modern online marketplaces.
+
+This frontend focuses on clean design, reusable components, and responsive layouts built for a modern shopping experience.
 
 **Live Demo:** https://client-shophub.netlify.app/
 
 ## Features
 
-- Minimal React + Vite starter optimized for landing pages
-- TailwindCSS utility-first styles + PostCSS
-- ESLint configuration for consistent code quality
-- Dev scripts for fast iteration (`dev`, `build`, `preview`)
-- React Router setup for multi-page demo pages
+### Home Page
+
+- Modern hero section
+- Featured products showcase
+- Promotional banners
+- Category sections
+- Responsive layouts
+
+
+
+### Authentication Pages
+
+- Login page
+- Registration page
+- Forgot password page
+- Reset password page
+
+### Additional Pages
+
+- About page
+- Contact page
+- Privacy policy, terms, and cookies pages
+- Responsive navigation menu
+- Footer with useful links
+
+### UI/UX Features
+
+- Fully responsive design
+- Mobile-friendly interface
+- Reusable React components
+- Clean and modern layout
+- Smooth user experience
 
 ## Tech Stack
 
